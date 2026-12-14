@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta navideña — IES Enrique Tierno Galván</title>
+  <link rel="stylesheet" href="css/fondo.css">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/javascript.js" defer></script>
+
+  <style>
+    .mensajepequeño { margin-top: 84px; }
+
+    .ojo { transform: none; }
+    .ojos-izq { left: 25px; }
+    .ojo-dere { right: 25px; }
+  </style>
+</head>
+<body>
+  <audio id="audio-villancico" src="contenido/villancico.mp3" loop preload="auto"></audio>
+
+  <div class="container">
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+
+    <div class="luna">
+      <div class="crater crater1"></div>
+      <div class="crater crater2"></div>
+      <div class="crater crater3"></div>
+    </div>
+
+    <div class="fugaz fugaz1"></div>
+    <div class="fugaz fugaz2"></div>
+    <div class="fugaz fugaz3"></div>
+  </div>
+
+  <h1>¡Feliz Navidad!</h1>
+  <p class="mensaje">y próspero Año Nuevo</p>
+
+  <div class="trineo">
+    <div class="patatrineo1"></div>
+    <div class="patatrineo2"></div>
+    <div class="patin"></div>
+    <div class="cuerpo-trineo"></div>
+    <div class="borde-dorado"></div>
+    <div class="bolsaregalos"></div>
+
+    <!-- Papá Noel -->
+    <div class="papanoelcara"></div>
+    <div class="barbapapanoel"></div>
+    <div class="goropapanoel"></div>
+    <div class="ponpong"></div>
+    <div class="pong2"></div>
+
+    <!-- Renos -->
+    <div class="arnes"></div>
+
+    <div class="reno reno2">
+      <div class="reno-cuerpo"></div>
+      <div class="reno-cuello"></div>
+      <div class="reno-cola"></div>
+      <div class="reno-cabeza">
+        <div class="reno-ojo"></div>
+        <div class="reno-oreja"></div>
+        <div class="reno-nariz"></div>
+        <div class="cuerno c1"></div>
+        <div class="cuerno c2"></div>
+      </div>
+      <div class="reno-pata pt1"></div>
+      <div class="reno-pata pt2"></div>
+      <div class="reno-pata pf1"></div>
+      <div class="reno-pata pf2"></div>
+    </div>
+
+    <div class="reno reno1">
+      <div class="reno-cuerpo"></div>
+      <div class="reno-cuello"></div>
+      <div class="reno-cola"></div>
+      <div class="reno-cabeza">
+        <div class="reno-ojo"></div>
+        <div class="reno-oreja"></div>
+        <div class="reno-nariz"></div>
+        <div class="cuerno c1"></div>
+        <div class="cuerno c2"></div>
+      </div>
+      <div class="reno-pata pt1"></div>
+      <div class="reno-pata pt2"></div>
+      <div class="reno-pata pf1"></div>
+      <div class="reno-pata pf2"></div>
+    </div>
+  </div>
+
+  <div class="carta">
+    <input type="checkbox" class="abrir" id="abrir">
+    <label class="sello mensaje" for="abrir" title="Haz clic para abrir o cerrar">Abrir</label>
+
+    <div class="carta-sobre"></div>
+
+    <div class="hoja">
+      <p class="mensaje mensajepequeño">¡Felices fiestas!</p>
+
+      <div class="dibujos">
+
+        <div class="arbol">
+          <div class="estrella">★</div>
+
+          <div class="copa copa1"><div class="internocop"></div></div>
+          <div class="copa copa2"><div class="internocop"></div></div>
+          <div class="copa copa3"><div class="internocop"></div></div>
+
+          <div class="alfombra"><div class="adorno-alfombra"></div></div>
+          <div class="tronco"></div>
+
+          <div class="adorno-arbol bola1"></div>
+          <div class="adorno-arbol bola2"></div>
+          <div class="adorno-arbol bola2-2"></div>
+          <div class="adorno-arbol bola3"></div>
+          <div class="adorno-arbol bola3-3"></div>
+          <div class="adorno-arbol bola3-4"></div>
+          <div class="adorno-arbol bola4"></div>
+          <div class="adorno-arbol bola5"></div>
+          <div class="adorno-arbol bola5-1"></div>
+          <div class="adorno-arbol bola5-2"></div>
+          <div class="adorno-arbol bola6"></div>
+
+          <div class="regalito rg1"></div>
+          <div class="regalito rg2"></div>
+          <div class="regalito rg3"></div>
+        </div>
+
+        <div class="casa">
+          <div class="paredes"></div>
+          <div class="chimenea"></div>
+          <div class="nieve-chimenea"></div>
+          <div class="humo"><span></span><span></span><span></span><span></span></div>
+          <div class="tejado"></div>
+          <div class="nieve-tejado"></div>
+          <div class="puerta"></div>
+          <div class="ventana"></div>
+          <div class="riel"></div>
+          <div class="calcetin calcetin1"><span></span></div>
+          <div class="calcetin calcetin2"><span></span></div>
+          <div class="nieve-suelo"></div>
+          <div class="huellas">
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+            <div class="pisada"></div>
+          </div>
+        </div>
+
+        <div class="muñeconieve">
+          <div class="cabezamuneco">
+            <div class="ojo ojos-izq"></div>
+            <div class="ojo ojo-dere"></div>
+            <div class="nariz"></div>
+          </div>
+          <div class="bufanda"></div>
+          <div class="bufanda-caida"></div>
+          <div class="cuerpomuneco">
+            <div class="mano1"></div>
+            <div class="mano2"></div>
+            <div class="botones"></div>
+            <div class="botones boton2"></div>
+            <div class="botones boton3"></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="inferior"></div>
+    <div class="envolcarta carta-izq"></div>
+    <div class="envolcarta carta-derecha"></div>
+  </div>
+
+  <p class="mensaje">De parte del IES Enrique Tierno Galván</p>
+
+  <div class="conjuntoRegalos">
+    <div class="regalo1"><div class="tapa1"></div><div class="cinta1"></div></div>
+    <div class="regalo2"><div class="tapa2"></div><div class="cinta2"></div></div>
+    <div class="regalo3"><div class="tapa3"></div><div class="cinta3"></div></div>
+    <div class="regalo4"><div class="tapa4"></div><div class="cinta4"></div></div>
+    <div class="regalo5"><div class="tapa5"></div><div class="cinta5"></div></div>
+    <div class="regalo6"><div class="tapa6"></div><div class="cinta6"></div></div>
+    <div class="regalo7"><div class="tapa7"></div><div class="cinta7"></div></div>
+    <div class="regalo8"><div class="tapa8"></div><div class="cinta8"></div></div>
+    <div class="regalo9"><div class="tapa9"></div><div class="cinta9"></div></div>
+    <div class="regalo10"><div class="tapa10"></div><div class="cinta10"></div></div>
+    <div class="regalo11"><div class="tapa11"></div><div class="cinta11"></div></div>
+    <div class="regalo12"><div class="tapa12"></div><div class="cinta12"></div></div>
+  </div>
+</body>
+</html>
